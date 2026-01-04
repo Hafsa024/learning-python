@@ -1,0 +1,17 @@
+# Lists
+fruits = ["apple", "banana", "cherry"]
+print("Fruits List:", fruits)
+fruits.append("orange")
+print("After adding orange:", fruits)
+fruits.remove("banana")
+print("After removing banana:", fruits)
+
+# Tuples
+colors = ("red", "green", "blue")
+print("Colors Tuple:", colors)
+
+# Dictionaries
+student = {"name": "Hafsa", "age": 24, "degree": "MCA"}
+print("Student Info:", student)
+student["year"] = 2024
+print("After adding year:", student)

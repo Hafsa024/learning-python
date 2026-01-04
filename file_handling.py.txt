@@ -1,0 +1,16 @@
+filename = "sample.txt"
+
+# Write to file
+with open(filename, "w") as f:
+    f.write("Hello Hafsa! Welcome to file handling in Python.\n")
+    f.write("This is a sample text file.\n")
+
+# Read from file
+with open(filename, "r") as f:
+    content = f.read()
+    print("File content:")
+    print(content)
+
+# Append new line
+with open(filename, "a") as f:
+    f.write("Adding a new line to the file.\n")
